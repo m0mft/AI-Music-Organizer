@@ -1,0 +1,12 @@
+spotipy
+shazamio
+aiohttp
+tqdm
+pydub
+mutagen
+rapidfuzz
+fuzzywuzzy
+musicbrainzngs
+pyacoustid
+flair
+essentia
